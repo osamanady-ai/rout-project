@@ -8,8 +8,7 @@ from __future__ import annotations
 
 import streamlit as st
 
-from src.data_loader import get_sidebar_metadata
-from src.ui_theme import apply_theme, render_sidebar_brand, render_sidebar_status
+from src.ui_theme import apply_theme, render_sidebar_brand
 
 st.set_page_config(
     page_title="SegmentAI",
@@ -38,10 +37,5 @@ nav = st.navigation(
         ],
     }
 )
-
-try:
-    render_sidebar_status(get_sidebar_metadata())
-except Exception:
-    pass
 
 nav.run()

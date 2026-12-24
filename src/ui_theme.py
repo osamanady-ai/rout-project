@@ -131,13 +131,23 @@ def apply_theme(page_title: str = "SegmentAI") -> None:
             padding-bottom: 3rem;
             max-width: 1380px;
         }
-        /* Keep sidebar brand cleanly above nav links */
-        section[data-testid="stSidebar"] > div:first-child {
+        /* Keep sidebar brand cleanly ABOVE nav links */
+        section[data-testid="stSidebar"] [data-testid="stSidebarContent"] {
             display: flex;
             flex-direction: column;
         }
         section[data-testid="stSidebar"] [data-testid="stSidebarHeader"] {
-            padding-bottom: 0.4rem;
+            order: 0;
+            padding: 0.6rem 0.75rem 0.1rem 0.75rem;
+        }
+        section[data-testid="stSidebar"] [data-testid="stSidebarUserContent"] {
+            order: 1;
+            padding-top: 0.2rem;
+            padding-bottom: 0.1rem;
+        }
+        section[data-testid="stSidebar"] [data-testid="stSidebarNav"] {
+            order: 2;
+            padding-top: 0.2rem;
         }
         /* Make multiselect chips compact & neat */
         span[data-baseweb="tag"] {
@@ -630,8 +640,8 @@ def render_sidebar_brand(metadata: Dict[str, Any] | None = None) -> None:
         b64 = base64.b64encode(logo_path.read_bytes()).decode("ascii")
         icon_html = (
             f'<img src="data:image/png;base64,{b64}" alt="SegmentAI" '
-            'style="width:40px;height:40px;border-radius:11px;display:block;'
-            'box-shadow:0 6px 18px rgba(124,92,255,0.35);flex-shrink:0;" />'
+            'style="width:46px;height:46px;border-radius:12px;display:block;object-fit:cover;'
+            'box-shadow:0 8px 22px rgba(124,92,255,0.38);flex-shrink:0;" />'
         )
     else:
         icon_html = '<div class="sa-brand-logo">S</div>'
@@ -639,9 +649,9 @@ def render_sidebar_brand(metadata: Dict[str, Any] | None = None) -> None:
     with st.sidebar:
         render_html(
             f"""
-            <div class="sa-brand">
+            <div class="sa-brand" style="padding:0.15rem 0.25rem 0.9rem 0.25rem;margin-bottom:0.25rem;">
                 {icon_html}
-                <div class="sa-brand-title" style="font-size:1.22rem;">SegmentAI</div>
+                <div class="sa-brand-title" style="font-size:1.3rem;letter-spacing:-0.02em;">SegmentAI</div>
             </div>
             """
         )

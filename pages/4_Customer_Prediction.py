@@ -130,32 +130,45 @@ with col_out:
     style_plotly(fig_aff, height=265, title="Affinity Across All Segment Centroids")
     st.plotly_chart(fig_aff, width="stretch")
 
-# Full-width balanced row: Playbook + Input Benchmark (zero dead whitespace!)
+# Full-width balanced row: Playbook + Benchmark glass card (equal height, all 4 columns visible!)
 render_section(f"Recommendations & benchmark for {seg_name}", "target")
-pb_col, bm_col = st.columns([1.05, 1.15], gap="large")
+pb_col, bm_col = st.columns([1.0, 1.18], gap="medium")
 with pb_col:
     render_html(
         f"""
-        <div class="sa-panel" style="height:100%;border-left:3px solid {seg_color};margin-bottom:0;">
+        <div class="sa-panel" style="min-height:282px;border-left:3px solid {seg_color};margin-bottom:0.85rem;">
             <div class="sa-panel-title">Recommended banking playbook</div>
-            <div class="sa-panel-desc" style="margin-bottom:0.45rem;"><strong>Strategy:</strong> {result['strategy']}</div>
-            <ul class="sa-list">{''.join(f'<li>{a}</li>' for a in result['actions'])}</ul>
+            <div class="sa-panel-desc" style="margin-bottom:0.55rem;"><strong>Strategy:</strong> {result['strategy']}</div>
+            <ul class="sa-list" style="margin-top:0.35rem;">{''.join(f'<li>{a}</li>' for a in result['actions'])}</ul>
         </div>
         """
     )
 
 with bm_col:
     prof = result["profile"]
-    bench_df = pd.DataFrame(
-        [
-            ("Frequency (tx)", f"{payload['Frequency']:.0f}", f"{prof['frequency_mean']:.2f} (mean)", f"{cfg['feature_means']['Frequency']:.2f} (mean)"),
-            ("Monetary ($ USD)", f"${payload['Monetary']:,.2f}", f"${prof['monetary_median']:,.2f}", f"${cfg['feature_medians']['Monetary']:,.2f}"),
-            ("Account Balance ($ USD)", f"${payload['AccountBalance']:,.2f}", f"${prof['balance_median']:,.2f}", f"${cfg['feature_medians']['AccountBalance']:,.2f}"),
-            ("Avg Transaction (derived)", f"${payload['Monetary']/max(payload['Frequency'],1):,.2f}", f"${prof['avg_tx_median']:,.2f}", "—"),
-        ],
-        columns=["Feature", "Entered Customer", f"{seg_name} Median", "Global Median"],
+    bench_rows = [
+        ("Frequency (tx)", f"{payload['Frequency']:.0f}", f"{prof['frequency_mean']:.2f} (mean)", f"{cfg['feature_means']['Frequency']:.2f} (mean)"),
+        ("Monetary ($ USD)", f"${payload['Monetary']:,.2f}", f"${prof['monetary_median']:,.2f}", f"${cfg['feature_medians']['Monetary']:,.2f}"),
+        ("Account Balance ($)", f"${payload['AccountBalance']:,.2f}", f"${prof['balance_median']:,.2f}", f"${cfg['feature_medians']['AccountBalance']:,.2f}"),
+        ("Avg Transaction (est.)", f"${payload['Monetary']/max(payload['Frequency'],1):,.2f}", f"${prof['avg_tx_median']:,.2f}", "—"),
+    ]
+    rows_html = "".join(
+        f"<tr><td><strong>{f}</strong></td><td class='num' style='color:#F8FAFC;font-weight:600;'>{e}</td>"
+        f"<td class='num' style='color:{seg_color};'>{s}</td><td class='num muted'>{g}</td></tr>"
+        for f, e, s, g in bench_rows
     )
-    st.dataframe(bench_df, width="stretch", hide_index=True)
+    render_html(
+        f"""
+        <div class="sa-panel" style="min-height:282px;margin-bottom:0.85rem;">
+            <div class="sa-panel-title">Input vs. segment benchmark</div>
+            <div class="sa-panel-desc" style="margin-bottom:0.35rem;">Compares entered metrics against <strong>{seg_name}</strong> and the global population.</div>
+            <table class="sa-table">
+                <thead><tr><th>Feature</th><th class="num">Entered</th><th class="num">Segment Median</th><th class="num">Global</th></tr></thead>
+                <tbody>{rows_html}</tbody>
+            </table>
+        </div>
+        """
+    )
 
 with st.expander("Batch CSV Scoring", expanded=False):
     st.caption("Upload a CSV with columns: `Frequency`, `Monetary`, `AccountBalance` (in USD $).")

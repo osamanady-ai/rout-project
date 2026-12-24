@@ -167,27 +167,38 @@ rings = "".join(
 )
 render_html(f'<div class="sa-ring-grid">{rings}</div>')
 
-p1, p2 = st.columns([1.15, 1], gap="large")
+p1, p2 = st.columns([1.15, 1], gap="medium")
 with p1:
     s2b = f"{cust['SpendToBalanceRatio']:.2f}x" if pd.notna(cust["SpendToBalanceRatio"]) else "N/A"
-    info_df = pd.DataFrame(
-        [
-            ("Max Recorded Balance", f"${cust['MaxAccountBalance']:,.2f}", f"Seg. median bal: ${seg_prof['balance_median']:,.2f}"),
-            ("Spend-to-Balance Ratio", s2b, "Total spend / balance"),
-            ("Avg Transaction Hour", f"{cust['AvgHour']:.1f}:00", "24h local time"),
-            ("Transaction Span", f"{int(cust['TxSpanDays'])} days", "First to latest tx"),
-            ("Customer Age", age_txt, f"Seg. median: {seg_prof.get('age_median') or '—'} yrs"),
-        ],
-        columns=["Metric", "Value", "Context"],
+    info_rows = [
+        ("Max Recorded Balance", f"${cust['MaxAccountBalance']:,.2f}", f"Seg. median: ${seg_prof['balance_median']:,.2f}"),
+        ("Spend-to-Balance Ratio", s2b, "Total spend / balance"),
+        ("Avg Transaction Hour", f"{cust['AvgHour']:.1f}:00", "24h local time"),
+        ("Transaction Span", f"{int(cust['TxSpanDays'])} days", "First to latest tx"),
+        ("Customer Age", age_txt, f"Seg. median: {seg_prof.get('age_median') or '—'} yrs"),
+    ]
+    rows_html = "".join(
+        f"<tr><td><strong>{k}</strong></td><td class='num' style='color:#F8FAFC;font-weight:600;'>{v}</td><td class='muted'>{c}</td></tr>"
+        for k, v, c in info_rows
     )
-    st.dataframe(info_df, width="stretch", hide_index=True)
+    render_html(
+        f"""
+        <div class="sa-panel" style="min-height:276px;margin-bottom:0.85rem;">
+            <div class="sa-panel-title">Account details &amp; context</div>
+            <table class="sa-table">
+                <thead><tr><th>Metric</th><th class="num">Value</th><th>Context</th></tr></thead>
+                <tbody>{rows_html}</tbody>
+            </table>
+        </div>
+        """
+    )
 
 with p2:
     render_html(
         f"""
-        <div class="sa-panel" style="height:100%;">
+        <div class="sa-panel" style="min-height:276px;border-left:3px solid {seg_color};margin-bottom:0.85rem;">
             <div class="sa-panel-title">Recommended banking actions</div>
-            <div class="sa-panel-desc" style="margin-bottom:0.45rem;"><strong>Strategy:</strong> {seg_prof['strategy']}</div>
+            <div class="sa-panel-desc" style="margin-bottom:0.5rem;"><strong>Strategy:</strong> {seg_prof['strategy']}</div>
             <ul class="sa-list">{''.join(f'<li>{a}</li>' for a in seg_prof['actions'])}</ul>
         </div>
         """

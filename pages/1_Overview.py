@@ -178,7 +178,7 @@ with c_left:
     )
     fig_d.update_xaxes(title="Transaction Date")
     fig_d.update_yaxes(title=m_pick)
-    style_plotly(fig_d, height=350, title=f"Daily {m_pick.lower()} trajectory ({cleaning['date_min']} → {cleaning['date_max']})")
+    style_plotly(fig_d, height=375, title=f"Daily {m_pick.lower()} trajectory ({cleaning['date_min']} → {cleaning['date_max']})")
     st.plotly_chart(fig_d, width="stretch")
 
 with c_right:

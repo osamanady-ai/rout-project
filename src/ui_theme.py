@@ -410,14 +410,61 @@ def apply_theme(page_title: str = "SegmentAI") -> None:
             line-height: 1.35;
         }
 
+        /* Crisp borderless dark glass tables (zero horizontal clipping) */
+        .sa-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 0.45rem;
+            font-size: 0.86rem;
+            font-variant-numeric: tabular-nums;
+        }
+        .sa-table th {
+            text-align: left;
+            font-size: 0.76rem;
+            font-weight: 600;
+            color: #94A3B8;
+            padding: 0.58rem 0.65rem;
+            border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+            white-space: nowrap;
+        }
+        .sa-table td {
+            padding: 0.68rem 0.65rem;
+            color: #E2E8F0;
+            border-bottom: 1px solid rgba(148, 163, 184, 0.10);
+            vertical-align: middle;
+        }
+        .sa-table tr:last-child td {
+            border-bottom: none;
+        }
+        .sa-table tr:hover td {
+            background: rgba(124, 92, 255, 0.06);
+        }
+        .sa-table td.num, .sa-table th.num {
+            text-align: right;
+            white-space: nowrap;
+        }
+        .sa-table td.muted {
+            color: #94A3B8;
+            font-size: 0.8rem;
+        }
+
+        /* Consistent glass card padding & vertical stretch */
+        div[data-testid="stVerticalBlockBorderWrapper"] {
+            height: 100%;
+        }
+
         /* Glass panels */
         .sa-panel {
             background: var(--sa-card);
             backdrop-filter: blur(12px);
             border: 1px solid var(--sa-border);
             border-radius: 14px;
-            padding: 1.2rem 1.3rem;
+            padding: 1.25rem 1.35rem;
             margin-bottom: 1rem;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            box-sizing: border-box;
         }
         .sa-panel-title {
             font-family: 'Plus Jakarta Sans', sans-serif;

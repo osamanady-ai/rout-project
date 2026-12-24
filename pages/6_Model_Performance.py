@@ -82,7 +82,7 @@ with c_bar:
     fig_mc.add_trace(go.Bar(name="Davies-Bouldin (↓)", x=short_names, y=comp_df["davies_bouldin"], marker_color="#38BDF8", text=[f"{v:.2f}" if v is not None else "—" for v in comp_df["davies_bouldin"]], textposition="outside"))
     fig_mc.update_layout(barmode="group")
     fig_mc.update_xaxes(title="", tickangle=-16)
-    style_plotly(fig_mc, height=390, title="Silhouette vs. Davies-Bouldin by Model")
+    style_plotly(fig_mc, height=405, title="Silhouette vs. Davies-Bouldin by Model")
     st.plotly_chart(fig_mc, width="stretch")
 
 render_section("Hyperparameter optimization curves", "activity")

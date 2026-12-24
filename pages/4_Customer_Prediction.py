@@ -85,16 +85,31 @@ with col_out:
     with hl:
         render_html(
             f"""
-            <div class="sa-hero" style="border-left:4px solid {seg_color};margin-bottom:0.8rem;">
-                <span class="sa-chip sa-chip-violet">Cluster {result['cluster_id']}</span>
-                <span class="sa-chip" style="margin-left:0.35rem;">Distance {result['distance_to_centroid']:.2f}</span>
+            <div class="sa-hero" style="border-left:4px solid {seg_color};margin-bottom:0.8rem;min-height:198px;display:flex;flex-direction:column;justify-content:center;">
+                <div>
+                    <span class="sa-chip sa-chip-violet">Cluster {result['cluster_id']}</span>
+                    <span class="sa-chip" style="margin-left:0.35rem;">Distance {result['distance_to_centroid']:.2f}</span>
+                </div>
                 <div class="sa-hero-title" style="color:{seg_color};">{seg_name}</div>
                 <p class="sa-body">{result['description']}</p>
             </div>
             """
         )
     with hr:
-        render_html(svg_ring_gauge(result["confidence_pct"], "Segment Affinity", f"{result['confidence_pct']:.0f}%", seg_color, "Centroid proximity", size=84))
+        ring_html = svg_ring_gauge(
+            result["confidence_pct"],
+            "Segment Affinity",
+            f"{result['confidence_pct']:.0f}%",
+            seg_color,
+            "Centroid proximity",
+            size=92,
+        )
+        render_html(
+            ring_html.replace(
+                'class="sa-kpi" style="text-align:center;padding:1rem 0.75rem;"',
+                'class="sa-kpi" style="text-align:center;padding:1rem 0.75rem;min-height:198px;justify-content:center;align-items:center;"',
+            )
+        )
 
     aff_df = pd.DataFrame(result["all_segment_distances"]).sort_values("affinity_pct", ascending=True)
     fig_aff = go.Figure(

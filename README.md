@@ -5,7 +5,8 @@ An end-to-end **Machine Learning & Dark AI SaaS Analytics Platform** trained on 
 - **Currency:** USD (`$`, converted from INR using the documented 2016 average rate: `1 USD = ₹67.2`)
 - **Features:** `["Frequency", "Monetary", "AccountBalance"]`
 - **Selected Model:** **K-Means (`k = 4`, `StandardScaler`)** — Silhouette **`0.3733`**, Davies-Bouldin **`0.8895`**, Calinski-Harabasz **`586,858.99`**, PCA 2D variance **`79.24%`**
-- **GitHub / Deployment Status:** Local repository (not pushed to GitHub yet).
+- **Live Demo:** https://segment-ai.streamlit.app
+- **GitHub Repository:** https://github.com/osamanady-ai/rout-project
 
 ---
 

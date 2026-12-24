@@ -121,13 +121,13 @@ def apply_theme(page_title: str = "SegmentAI") -> None:
         }
 
         header[data-testid="stHeader"] {
-            background: rgba(7, 11, 20, 0.75);
-            backdrop-filter: blur(10px);
+            background: rgba(7, 11, 20, 0.94);
+            backdrop-filter: none;
             border-bottom: 1px solid rgba(148, 163, 184, 0.08);
         }
 
         .main .block-container {
-            padding-top: 3.6rem;
+            padding-top: 4.5rem;
             padding-bottom: 3rem;
             max-width: 1380px;
         }

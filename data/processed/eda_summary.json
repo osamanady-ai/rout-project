@@ -1,0 +1,786 @@
+{
+  "currency_symbol": "$",
+  "currency_code": "USD",
+  "inr_per_usd": 67.2,
+  "total_customers": 881940,
+  "total_transactions": 1045289,
+  "total_amount": 24493211.71,
+  "total_balance": 1515245414.33,
+  "total_locations": 9013,
+  "avg_tx_amount": 23.43,
+  "median_tx_amount": 6.85,
+  "avg_balance_per_customer": 1718.08,
+  "median_balance_per_customer": 250.31,
+  "avg_spend_per_customer": 27.77,
+  "median_spend_per_customer": 8.0,
+  "median_customer_age": 29.0,
+  "repeat_customer_rate_pct": 16.2,
+  "top_10_pct_spend_share": 63.24,
+  "top_10_pct_balance_share": 76.76,
+  "daily_trends": [
+    {
+      "TransactionDateStr": "2016-08-01",
+      "Amount": 438561.24,
+      "Transactions": 20341,
+      "Customers": 20259,
+      "AvgTxAmount": 21.56
+    },
+    {
+      "TransactionDateStr": "2016-08-02",
+      "Amount": 452390.15,
+      "Transactions": 20864,
+      "Customers": 20788,
+      "AvgTxAmount": 21.68
+    },
+    {
+      "TransactionDateStr": "2016-08-03",
+      "Amount": 458540.44,
+      "Transactions": 20527,
+      "Customers": 20459,
+      "AvgTxAmount": 22.34
+    },
+    {
+      "TransactionDateStr": "2016-08-04",
+      "Amount": 529850.3,
+      "Transactions": 20591,
+      "Customers": 20519,
+      "AvgTxAmount": 25.73
+    },
+    {
+      "TransactionDateStr": "2016-08-05",
+      "Amount": 515905.26,
+      "Transactions": 21007,
+      "Customers": 20926,
+      "AvgTxAmount": 24.56
+    },
+    {
+      "TransactionDateStr": "2016-08-06",
+      "Amount": 705540.46,
+      "Transactions": 26479,
+      "Customers": 26370,
+      "AvgTxAmount": 26.65
+    },
+    {
+      "TransactionDateStr": "2016-08-07",
+      "Amount": 678804.56,
+      "Transactions": 27172,
+      "Customers": 27046,
+      "AvgTxAmount": 24.98
+    },
+    {
+      "TransactionDateStr": "2016-08-08",
+      "Amount": 446886.47,
+      "Transactions": 20951,
+      "Customers": 20863,
+      "AvgTxAmount": 21.33
+    },
+    {
+      "TransactionDateStr": "2016-08-09",
+      "Amount": 497507.07,
+      "Transactions": 21758,
+      "Customers": 21695,
+      "AvgTxAmount": 22.87
+    },
+    {
+      "TransactionDateStr": "2016-08-10",
+      "Amount": 473487.77,
+      "Transactions": 21539,
+      "Customers": 21449,
+      "AvgTxAmount": 21.98
+    },
+    {
+      "TransactionDateStr": "2016-08-11",
+      "Amount": 471696.31,
+      "Transactions": 21737,
+      "Customers": 21660,
+      "AvgTxAmount": 21.7
+    },
+    {
+      "TransactionDateStr": "2016-08-12",
+      "Amount": 515401.36,
+      "Transactions": 22360,
+      "Customers": 22281,
+      "AvgTxAmount": 23.05
+    },
+    {
+      "TransactionDateStr": "2016-08-13",
+      "Amount": 662229.02,
+      "Transactions": 26812,
+      "Customers": 26677,
+      "AvgTxAmount": 24.7
+    },
+    {
+      "TransactionDateStr": "2016-08-14",
+      "Amount": 678171.86,
+      "Transactions": 25500,
+      "Customers": 25377,
+      "AvgTxAmount": 26.59
+    },
+    {
+      "TransactionDateStr": "2016-08-15",
+      "Amount": 657373.18,
+      "Transactions": 24092,
+      "Customers": 23998,
+      "AvgTxAmount": 27.29
+    },
+    {
+      "TransactionDateStr": "2016-08-16",
+      "Amount": 482510.94,
+      "Transactions": 20354,
+      "Customers": 20293,
+      "AvgTxAmount": 23.71
+    },
+    {
+      "TransactionDateStr": "2016-08-17",
+      "Amount": 499572.35,
+      "Transactions": 21048,
+      "Customers": 20978,
+      "AvgTxAmount": 23.73
+    },
+    {
+      "TransactionDateStr": "2016-08-18",
+      "Amount": 449754.75,
+      "Transactions": 19395,
+      "Customers": 19331,
+      "AvgTxAmount": 23.19
+    },
+    {
+      "TransactionDateStr": "2016-08-19",
+      "Amount": 394957.69,
+      "Transactions": 18650,
+      "Customers": 18585,
+      "AvgTxAmount": 21.18
+    },
+    {
+      "TransactionDateStr": "2016-08-20",
+      "Amount": 509534.15,
+      "Transactions": 21267,
+      "Customers": 21189,
+      "AvgTxAmount": 23.96
+    },
+    {
+      "TransactionDateStr": "2016-08-21",
+      "Amount": 509508.9,
+      "Transactions": 22917,
+      "Customers": 22828,
+      "AvgTxAmount": 22.23
+    },
+    {
+      "TransactionDateStr": "2016-08-22",
+      "Amount": 446542.49,
+      "Transactions": 18511,
+      "Customers": 18445,
+      "AvgTxAmount": 24.12
+    },
+    {
+      "TransactionDateStr": "2016-08-23",
+      "Amount": 395092.87,
+      "Transactions": 17319,
+      "Customers": 17268,
+      "AvgTxAmount": 22.81
+    },
+    {
+      "TransactionDateStr": "2016-08-24",
+      "Amount": 440355.72,
+      "Transactions": 17963,
+      "Customers": 17889,
+      "AvgTxAmount": 24.51
+    },
+    {
+      "TransactionDateStr": "2016-08-25",
+      "Amount": 433578.94,
+      "Transactions": 18501,
+      "Customers": 18441,
+      "AvgTxAmount": 23.44
+    },
+    {
+      "TransactionDateStr": "2016-08-26",
+      "Amount": 388624.14,
+      "Transactions": 17688,
+      "Customers": 17623,
+      "AvgTxAmount": 21.97
+    },
+    {
+      "TransactionDateStr": "2016-08-27",
+      "Amount": 518096.64,
+      "Transactions": 21401,
+      "Customers": 21328,
+      "AvgTxAmount": 24.21
+    },
+    {
+      "TransactionDateStr": "2016-08-28",
+      "Amount": 470980.08,
+      "Transactions": 21007,
+      "Customers": 20943,
+      "AvgTxAmount": 22.42
+    },
+    {
+      "TransactionDateStr": "2016-08-29",
+      "Amount": 353181.94,
+      "Transactions": 16817,
+      "Customers": 16768,
+      "AvgTxAmount": 21.0
+    },
+    {
+      "TransactionDateStr": "2016-08-30",
+      "Amount": 387760.19,
+      "Transactions": 17360,
+      "Customers": 17301,
+      "AvgTxAmount": 22.34
+    },
+    {
+      "TransactionDateStr": "2016-08-31",
+      "Amount": 427461.85,
+      "Transactions": 19647,
+      "Customers": 19566,
+      "AvgTxAmount": 21.76
+    },
+    {
+      "TransactionDateStr": "2016-09-01",
+      "Amount": 494739.12,
+      "Transactions": 22240,
+      "Customers": 22185,
+      "AvgTxAmount": 22.25
+    },
+    {
+      "TransactionDateStr": "2016-09-02",
+      "Amount": 544286.71,
+      "Transactions": 22787,
+      "Customers": 22721,
+      "AvgTxAmount": 23.89
+    },
+    {
+      "TransactionDateStr": "2016-09-03",
+      "Amount": 673349.75,
+      "Transactions": 26372,
+      "Customers": 26276,
+      "AvgTxAmount": 25.53
+    },
+    {
+      "TransactionDateStr": "2016-09-04",
+      "Amount": 678852.95,
+      "Transactions": 26500,
+      "Customers": 26388,
+      "AvgTxAmount": 25.62
+    },
+    {
+      "TransactionDateStr": "2016-09-05",
+      "Amount": 493871.73,
+      "Transactions": 21185,
+      "Customers": 21116,
+      "AvgTxAmount": 23.31
+    },
+    {
+      "TransactionDateStr": "2016-09-06",
+      "Amount": 441013.85,
+      "Transactions": 19591,
+      "Customers": 19525,
+      "AvgTxAmount": 22.51
+    },
+    {
+      "TransactionDateStr": "2016-09-07",
+      "Amount": 452565.7,
+      "Transactions": 21094,
+      "Customers": 21029,
+      "AvgTxAmount": 21.45
+    },
+    {
+      "TransactionDateStr": "2016-09-08",
+      "Amount": 503619.53,
+      "Transactions": 21713,
+      "Customers": 21631,
+      "AvgTxAmount": 23.19
+    },
+    {
+      "TransactionDateStr": "2016-09-09",
+      "Amount": 502757.47,
+      "Transactions": 21521,
+      "Customers": 21443,
+      "AvgTxAmount": 23.36
+    },
+    {
+      "TransactionDateStr": "2016-09-10",
+      "Amount": 589326.19,
+      "Transactions": 25702,
+      "Customers": 25616,
+      "AvgTxAmount": 22.93
+    },
+    {
+      "TransactionDateStr": "2016-09-11",
+      "Amount": 618988.22,
+      "Transactions": 25410,
+      "Customers": 25301,
+      "AvgTxAmount": 24.36
+    },
+    {
+      "TransactionDateStr": "2016-09-12",
+      "Amount": 455872.83,
+      "Transactions": 20701,
+      "Customers": 20632,
+      "AvgTxAmount": 22.02
+    },
+    {
+      "TransactionDateStr": "2016-09-13",
+      "Amount": 443596.68,
+      "Transactions": 20564,
+      "Customers": 20490,
+      "AvgTxAmount": 21.57
+    },
+    {
+      "TransactionDateStr": "2016-09-14",
+      "Amount": 448346.83,
+      "Transactions": 19918,
+      "Customers": 19847,
+      "AvgTxAmount": 22.51
+    },
+    {
+      "TransactionDateStr": "2016-09-15",
+      "Amount": 434930.1,
+      "Transactions": 19709,
+      "Customers": 19641,
+      "AvgTxAmount": 22.07
+    },
+    {
+      "TransactionDateStr": "2016-09-18",
+      "Amount": 353259.85,
+      "Transactions": 14661,
+      "Customers": 14626,
+      "AvgTxAmount": 24.1
+    },
+    {
+      "TransactionDateStr": "2016-09-22",
+      "Amount": 189600.7,
+      "Transactions": 6953,
+      "Customers": 6951,
+      "AvgTxAmount": 27.27
+    },
+    {
+      "TransactionDateStr": "2016-09-23",
+      "Amount": 70432.7,
+      "Transactions": 3478,
+      "Customers": 3477,
+      "AvgTxAmount": 20.25
+    },
+    {
+      "TransactionDateStr": "2016-09-25",
+      "Amount": 179310.19,
+      "Transactions": 8150,
+      "Customers": 8136,
+      "AvgTxAmount": 22.0
+    },
+    {
+      "TransactionDateStr": "2016-09-26",
+      "Amount": 309088.2,
+      "Transactions": 12436,
+      "Customers": 12416,
+      "AvgTxAmount": 24.85
+    },
+    {
+      "TransactionDateStr": "2016-09-27",
+      "Amount": 162154.74,
+      "Transactions": 7434,
+      "Customers": 7424,
+      "AvgTxAmount": 21.81
+    },
+    {
+      "TransactionDateStr": "2016-09-30",
+      "Amount": 49332.2,
+      "Transactions": 1945,
+      "Customers": 1945,
+      "AvgTxAmount": 25.36
+    },
+    {
+      "TransactionDateStr": "2016-10-16",
+      "Amount": 15.87,
+      "Transactions": 3,
+      "Customers": 3,
+      "AvgTxAmount": 5.29
+    },
+    {
+      "TransactionDateStr": "2016-10-21",
+      "Amount": 114040.51,
+      "Transactions": 3647,
+      "Customers": 3642,
+      "AvgTxAmount": 31.27
+    }
+  ],
+  "monthly_trends": [
+    {
+      "TransactionMonth": "2016-08",
+      "Amount": 15289859.09,
+      "Transactions": 651575,
+      "Customers": 584703,
+      "AvgTxAmount": 23.47
+    },
+    {
+      "TransactionMonth": "2016-09",
+      "Amount": 9089296.24,
+      "Transactions": 390064,
+      "Customers": 365349,
+      "AvgTxAmount": 23.3
+    },
+    {
+      "TransactionMonth": "2016-10",
+      "Amount": 114056.38,
+      "Transactions": 3650,
+      "Customers": 3645,
+      "AvgTxAmount": 31.25
+    }
+  ],
+  "location_stats": [
+    {
+      "CustLocation": "MUMBAI",
+      "Customers": 101391,
+      "Transactions": 103239,
+      "Amount": 2667785.15,
+      "AmountSharePct": 10.89
+    },
+    {
+      "CustLocation": "NEW DELHI",
+      "Customers": 83270,
+      "Transactions": 84624,
+      "Amount": 2387153.78,
+      "AmountSharePct": 9.75
+    },
+    {
+      "CustLocation": "BANGALORE",
+      "Customers": 80186,
+      "Transactions": 81390,
+      "Amount": 1760945.19,
+      "AmountSharePct": 7.19
+    },
+    {
+      "CustLocation": "GURGAON",
+      "Customers": 72714,
+      "Transactions": 73670,
+      "Amount": 1666934.65,
+      "AmountSharePct": 6.81
+    },
+    {
+      "CustLocation": "DELHI",
+      "Customers": 69789,
+      "Transactions": 70733,
+      "Amount": 1573914.81,
+      "AmountSharePct": 6.43
+    },
+    {
+      "CustLocation": "KOLKATA",
+      "Customers": 19839,
+      "Transactions": 19939,
+      "Amount": 901465.88,
+      "AmountSharePct": 3.68
+    },
+    {
+      "CustLocation": "CHENNAI",
+      "Customers": 29735,
+      "Transactions": 29921,
+      "Amount": 663187.66,
+      "AmountSharePct": 2.71
+    },
+    {
+      "CustLocation": "NOIDA",
+      "Customers": 32462,
+      "Transactions": 32675,
+      "Amount": 660361.39,
+      "AmountSharePct": 2.7
+    },
+    {
+      "CustLocation": "PUNE",
+      "Customers": 25616,
+      "Transactions": 25756,
+      "Amount": 584135.03,
+      "AmountSharePct": 2.38
+    },
+    {
+      "CustLocation": "HYDERABAD",
+      "Customers": 22855,
+      "Transactions": 22974,
+      "Amount": 535749.35,
+      "AmountSharePct": 2.19
+    },
+    {
+      "CustLocation": "THANE",
+      "Customers": 21325,
+      "Transactions": 21426,
+      "Amount": 403231.93,
+      "AmountSharePct": 1.65
+    },
+    {
+      "CustLocation": "GHAZIABAD",
+      "Customers": 15727,
+      "Transactions": 15792,
+      "Amount": 387140.12,
+      "AmountSharePct": 1.58
+    },
+    {
+      "CustLocation": "AHMEDABAD",
+      "Customers": 12196,
+      "Transactions": 12231,
+      "Amount": 311917.81,
+      "AmountSharePct": 1.27
+    },
+    {
+      "CustLocation": "NAVI MUMBAI",
+      "Customers": 12943,
+      "Transactions": 12987,
+      "Amount": 309885.78,
+      "AmountSharePct": 1.27
+    },
+    {
+      "CustLocation": "FARIDABAD",
+      "Customers": 11260,
+      "Transactions": 11297,
+      "Amount": 222495.02,
+      "AmountSharePct": 0.91
+    }
+  ],
+  "gender_stats": [
+    {
+      "CustGender": "M",
+      "Customers": 643914,
+      "TotalAmount": 17581716.29,
+      "MedianBalance": 231.0,
+      "MedianSpend": 7.44,
+      "CustomerSharePct": 73.01
+    },
+    {
+      "CustGender": "F",
+      "Customers": 237088,
+      "TotalAmount": 6877111.28,
+      "MedianBalance": 306.635,
+      "MedianSpend": 9.61,
+      "CustomerSharePct": 26.88
+    },
+    {
+      "CustGender": "UNKNOWN",
+      "Customers": 937,
+      "TotalAmount": 33900.51,
+      "MedianBalance": 8.04,
+      "MedianSpend": 6.55,
+      "CustomerSharePct": 0.11
+    },
+    {
+      "CustGender": "Other",
+      "Customers": 1,
+      "TotalAmount": 483.63,
+      "MedianBalance": 744.79,
+      "MedianSpend": 483.63,
+      "CustomerSharePct": 0.0
+    }
+  ],
+  "age_distribution": [
+    {
+      "AgeGroup": "15\u201321",
+      "Customers": 36879
+    },
+    {
+      "AgeGroup": "22\u201327",
+      "Customers": 313748
+    },
+    {
+      "AgeGroup": "28\u201334",
+      "Customers": 280770
+    },
+    {
+      "AgeGroup": "35\u201344",
+      "Customers": 143197
+    },
+    {
+      "AgeGroup": "45\u201354",
+      "Customers": 41638
+    },
+    {
+      "AgeGroup": "55\u201364",
+      "Customers": 15163
+    },
+    {
+      "AgeGroup": "65+",
+      "Customers": 6997
+    }
+  ],
+  "dow_stats": [
+    {
+      "DayOfWeek": "Monday",
+      "Transactions": 155034,
+      "Amount": 3601378.08
+    },
+    {
+      "DayOfWeek": "Tuesday",
+      "Transactions": 145244,
+      "Amount": 3262026.49
+    },
+    {
+      "DayOfWeek": "Wednesday",
+      "Transactions": 141736,
+      "Amount": 3200330.66
+    },
+    {
+      "DayOfWeek": "Thursday",
+      "Transactions": 150839,
+      "Amount": 3507769.75
+    },
+    {
+      "DayOfWeek": "Friday",
+      "Transactions": 133083,
+      "Amount": 3095738.04
+    },
+    {
+      "DayOfWeek": "Saturday",
+      "Transactions": 148033,
+      "Amount": 3658076.21
+    },
+    {
+      "DayOfWeek": "Sunday",
+      "Transactions": 171320,
+      "Amount": 4167892.48
+    }
+  ],
+  "hourly_stats": [
+    {
+      "TransactionHour": 0,
+      "Transactions": 17913,
+      "Amount": 360060.85
+    },
+    {
+      "TransactionHour": 1,
+      "Transactions": 8792,
+      "Amount": 159697.87
+    },
+    {
+      "TransactionHour": 2,
+      "Transactions": 5483,
+      "Amount": 96750.35
+    },
+    {
+      "TransactionHour": 3,
+      "Transactions": 4645,
+      "Amount": 75023.8
+    },
+    {
+      "TransactionHour": 4,
+      "Transactions": 4510,
+      "Amount": 67410.95
+    },
+    {
+      "TransactionHour": 5,
+      "Transactions": 5303,
+      "Amount": 77264.33
+    },
+    {
+      "TransactionHour": 6,
+      "Transactions": 8158,
+      "Amount": 128750.35
+    },
+    {
+      "TransactionHour": 7,
+      "Transactions": 14485,
+      "Amount": 225888.18
+    },
+    {
+      "TransactionHour": 8,
+      "Transactions": 23413,
+      "Amount": 363438.66
+    },
+    {
+      "TransactionHour": 9,
+      "Transactions": 32963,
+      "Amount": 586514.85
+    },
+    {
+      "TransactionHour": 10,
+      "Transactions": 42498,
+      "Amount": 808985.88
+    },
+    {
+      "TransactionHour": 11,
+      "Transactions": 52212,
+      "Amount": 1206312.44
+    },
+    {
+      "TransactionHour": 12,
+      "Transactions": 60700,
+      "Amount": 1546280.83
+    },
+    {
+      "TransactionHour": 13,
+      "Transactions": 64816,
+      "Amount": 1707989.2
+    },
+    {
+      "TransactionHour": 14,
+      "Transactions": 66345,
+      "Amount": 1789601.99
+    },
+    {
+      "TransactionHour": 15,
+      "Transactions": 64652,
+      "Amount": 1747300.35
+    },
+    {
+      "TransactionHour": 16,
+      "Transactions": 64180,
+      "Amount": 1812032.98
+    },
+    {
+      "TransactionHour": 17,
+      "Transactions": 69040,
+      "Amount": 2006145.02
+    },
+    {
+      "TransactionHour": 18,
+      "Transactions": 79119,
+      "Amount": 2172416.87
+    },
+    {
+      "TransactionHour": 19,
+      "Transactions": 94173,
+      "Amount": 2208163.87
+    },
+    {
+      "TransactionHour": 20,
+      "Transactions": 96834,
+      "Amount": 2182911.95
+    },
+    {
+      "TransactionHour": 21,
+      "Transactions": 79959,
+      "Amount": 1597991.13
+    },
+    {
+      "TransactionHour": 22,
+      "Transactions": 53407,
+      "Amount": 955180.55
+    },
+    {
+      "TransactionHour": 23,
+      "Transactions": 31689,
+      "Amount": 611098.46
+    }
+  ],
+  "frequency_distribution": [
+    {
+      "Frequency": 1,
+      "Customers": 739091
+    },
+    {
+      "Frequency": 2,
+      "Customers": 124365
+    },
+    {
+      "Frequency": 3,
+      "Customers": 16641
+    },
+    {
+      "Frequency": 4,
+      "Customers": 1684
+    },
+    {
+      "Frequency": 5,
+      "Customers": 145
+    },
+    {
+      "Frequency": 6,
+      "Customers": 14
+    }
+  ]
+}

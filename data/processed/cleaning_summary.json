@@ -1,0 +1,121 @@
+{
+  "quality_report": {
+    "shape": [
+      1048567,
+      9
+    ],
+    "columns": [
+      "TransactionID",
+      "CustomerID",
+      "CustomerDOB",
+      "CustGender",
+      "CustLocation",
+      "CustAccountBalance",
+      "TransactionDate",
+      "TransactionTime",
+      "TransactionAmount (INR)"
+    ],
+    "dtypes": {
+      "TransactionID": "str",
+      "CustomerID": "str",
+      "CustomerDOB": "str",
+      "CustGender": "str",
+      "CustLocation": "str",
+      "CustAccountBalance": "float64",
+      "TransactionDate": "str",
+      "TransactionTime": "int64",
+      "TransactionAmount (INR)": "float64"
+    },
+    "missing_counts": {
+      "TransactionID": 0,
+      "CustomerID": 0,
+      "CustomerDOB": 3397,
+      "CustGender": 1100,
+      "CustLocation": 151,
+      "CustAccountBalance": 2369,
+      "TransactionDate": 0,
+      "TransactionTime": 0,
+      "TransactionAmount (INR)": 0
+    },
+    "missing_pct": {
+      "TransactionID": 0.0,
+      "CustomerID": 0.0,
+      "CustomerDOB": 0.32,
+      "CustGender": 0.1,
+      "CustLocation": 0.01,
+      "CustAccountBalance": 0.23,
+      "TransactionDate": 0.0,
+      "TransactionTime": 0.0,
+      "TransactionAmount (INR)": 0.0
+    },
+    "exact_duplicates": 0,
+    "sentinel_dob_1800": 57339,
+    "amount_le_zero": 835,
+    "balance_le_zero": 2711,
+    "balance_lt_zero": 0,
+    "unique_customers_raw": 884265,
+    "unique_locations": 9355,
+    "gender_counts": {
+      "M": 765530,
+      "F": 281936,
+      "nan": 1100,
+      "T": 1
+    }
+  },
+  "audit": {
+    "source_file": "bank_transactions.csv",
+    "encoding_used": "utf-8",
+    "raw_rows": 1048567,
+    "raw_columns": 9,
+    "exact_duplicates_removed": 0,
+    "missing_balance_rows": 2369,
+    "non_positive_amount_rows": 909,
+    "negative_balance_rows": 0,
+    "invalid_date_rows": 0,
+    "sentinel_dob_rows": 57056,
+    "missing_dob_rows": 3386,
+    "out_of_range_age_rows": 491,
+    "missing_gender_filled": 1100,
+    "missing_location_filled": 151,
+    "clean_rows": 1045289,
+    "clean_unique_customers": 881940,
+    "clean_unique_transactions": 1045289,
+    "clean_unique_locations": 9325,
+    "date_min": "2016-08-01",
+    "date_max": "2016-10-21",
+    "total_clean_amount": 24493211.71,
+    "retention_rate_pct": 99.69,
+    "steps": [
+      {
+        "step": "Check & remove exact duplicate rows",
+        "removed": 0,
+        "remaining": 1048567,
+        "reason": "Exact duplicates inflate customer spend, balance, and transaction counts."
+      },
+      {
+        "step": "Drop rows with missing CustAccountBalance",
+        "removed": 2369,
+        "remaining": 1046198,
+        "reason": "Account balance is a core wealth feature (only 0.23% of rows missing; avoids distorting wealth clusters via imputation)."
+      },
+      {
+        "step": "Remove non-positive TransactionAmount (<= 0 INR)",
+        "removed": 909,
+        "remaining": 1045289,
+        "reason": "Zero-amount entries represent fee waivers, balance inquiries, or reversals rather than real spend."
+      },
+      {
+        "step": "Impute missing CustGender & CustLocation labels",
+        "removed": 0,
+        "remaining": 1045289,
+        "reason": "Preserved 1,100 gender and 151 location rows as 'Unknown'/'UNKNOWN' to avoid discarding valid banking activity."
+      },
+      {
+        "step": "Clean CustomerDOB (1/1/1800 sentinel & 2-digit year pivot)",
+        "removed": 0,
+        "remaining": 1045289,
+        "reason": "Flagged 57,056 sentinel '1/1/1800' records, 3,386 missing DOBs, and 491 out-of-range ages (<15 or >100) as NaN without dropping valid transactions."
+      }
+    ]
+  }
+}

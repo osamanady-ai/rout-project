@@ -621,12 +621,21 @@ def apply_theme(page_title: str = "SegmentAI") -> None:
 
 
 def render_sidebar_brand(metadata: Dict[str, Any] | None = None) -> None:
-    """Render clean minimal SegmentAI title at the top of the sidebar."""
+    """Render custom geometric SegmentAI cluster logo & title in the sidebar."""
+    logo_svg = (
+        '<svg width="24" height="24" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">'
+        '<path d="M14 3.5A10.5 10.5 0 0 1 24.1 11.2" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>'
+        '<path d="M24.3 15.8A10.5 10.5 0 0 1 16.3 24.2" stroke="#A5F3FC" stroke-width="3.2" stroke-linecap="round"/>'
+        '<path d="M11.7 24.2A10.5 10.5 0 0 1 3.7 15.8" stroke="#6EE7B7" stroke-width="3.2" stroke-linecap="round"/>'
+        '<path d="M3.9 11.2A10.5 10.5 0 0 1 10.8 4.0" stroke="#DDD6FE" stroke-width="3.2" stroke-linecap="round"/>'
+        '<circle cx="14" cy="14" r="3.4" fill="#FFFFFF"/>'
+        '</svg>'
+    )
     with st.sidebar:
         render_html(
-            """
+            f"""
             <div class="sa-brand">
-                <div class="sa-brand-logo" style="font-family:Plus Jakarta Sans,sans-serif;font-weight:800;font-size:1.05rem;">S</div>
+                <div class="sa-brand-logo" style="background:linear-gradient(135deg,#6D28D9 0%,#4F46E5 55%,#0EA5E9 100%);">{logo_svg}</div>
                 <div class="sa-brand-title" style="font-size:1.18rem;">SegmentAI</div>
             </div>
             """

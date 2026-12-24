@@ -50,7 +50,7 @@ render_topbar(
     ],
 )
 
-f1, f2, f3 = st.columns([2.2, 0.9, 0.9], gap="medium")
+f1, f2, f3 = st.columns([3.0, 0.78, 0.78], gap="small")
 with f1:
     selected_segs = st.multiselect("Filter segments", options=seg_order, default=seg_order, key="ov_segs")
 with f2:

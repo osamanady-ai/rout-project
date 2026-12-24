@@ -124,25 +124,26 @@ def apply_theme(page_title: str = "SegmentAI") -> None:
             background: transparent !important;
             backdrop-filter: none !important;
             border-bottom: none !important;
-            height: 0.75rem !important;
-            min-height: 0 !important;
+            height: 2.6rem !important;
+            min-height: 2.6rem !important;
         }
-        /* Hide empty local Deploy button */
-        div[data-testid="stAppDeployButton"] {
+        /* Hide empty local Deploy button & distracting running-figure widget */
+        div[data-testid="stAppDeployButton"],
+        div[data-testid="stStatusWidget"] {
             display: none !important;
         }
-        /* Override Streamlit 1.67 default 6rem main block top padding so content aligns with sidebar brand */
+        /* Clean balanced top spacing — zero overlap with header toolbar */
         .main .block-container,
         [data-testid="stMainBlockContainer"] {
-            padding-top: 1.35rem !important;
+            padding-top: 2.75rem !important;
             padding-bottom: 2.5rem !important;
             max-width: 1380px !important;
         }
-        /* Remove extra gap above sidebar brand */
+        /* Keep sidebar brand aligned comfortably at top */
         section[data-testid="stSidebar"] [data-testid="stSidebarHeader"] {
-            height: 1.2rem !important;
-            min-height: 0 !important;
-            padding: 0.35rem 0.75rem 0 0.75rem !important;
+            height: 2.4rem !important;
+            min-height: 2.4rem !important;
+            padding: 0.45rem 0.75rem 0 0.75rem !important;
         }
         /* Keep sidebar brand cleanly ABOVE nav links */
         section[data-testid="stSidebar"] [data-testid="stSidebarContent"] {

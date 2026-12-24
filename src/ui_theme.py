@@ -163,6 +163,19 @@ def apply_theme(page_title: str = "SegmentAI") -> None:
             order: 2;
             padding-top: 0.2rem;
         }
+        /* Signature right beneath the bottom sidebar divider */
+        section[data-testid="stSidebar"] [data-testid="stSidebarNav"]::after {
+            content: "Eng.Osama Nady";
+            display: block;
+            margin-top: 0.9rem;
+            padding: 0.75rem 0.75rem 0.4rem 0.75rem;
+            text-align: center;
+            font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.02em;
+            color: #CBD5E1;
+        }
         /* Make multiselect chips compact & neat */
         span[data-baseweb="tag"] {
             background: rgba(124, 92, 255, 0.22) !important;

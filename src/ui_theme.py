@@ -163,22 +163,24 @@ def apply_theme(page_title: str = "SegmentAI") -> None:
             order: 2;
             padding-top: 0.2rem;
         }
-        /* Signature right beneath the bottom sidebar divider */
-        section[data-testid="stSidebar"] [data-testid="stSidebarNav"]::after {
+        /* Signature pill cleanly pinned at the bottom of the sidebar content */
+        section[data-testid="stSidebar"] [data-testid="stSidebarContent"]::after {
             content: "Eng.Osama Nady";
+            order: 99;
             display: block;
-            margin-top: 0.85rem;
-            padding: 0.75rem 0.75rem 0.45rem 0.75rem;
+            margin: 1rem 0.9rem 1.25rem 0.9rem;
+            padding: 0.55rem 0.85rem;
+            border-radius: 10px;
+            border: 1px solid rgba(56, 189, 248, 0.45);
+            background: linear-gradient(135deg, rgba(124, 92, 255, 0.22) 0%, rgba(56, 189, 248, 0.16) 100%);
             text-align: center;
             font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
-            font-size: 0.96rem;
+            font-size: 0.94rem;
             font-weight: 700;
             letter-spacing: 0.03em;
-            background: linear-gradient(90deg, #A78BFA 0%, #38BDF8 55%, #34D399 100%);
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
-            filter: drop-shadow(0 0 8px rgba(56, 189, 248, 0.45));
+            color: #38BDF8 !important;
+            text-shadow: 0 0 12px rgba(56, 189, 248, 0.65);
+            box-shadow: 0 0 18px rgba(124, 92, 255, 0.22);
         }
         /* Make multiselect chips compact & neat */
         span[data-baseweb="tag"] {

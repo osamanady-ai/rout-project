@@ -121,13 +121,18 @@ def apply_theme(page_title: str = "SegmentAI") -> None:
         }
 
         header[data-testid="stHeader"] {
-            background: rgba(7, 11, 20, 0.94);
+            background: transparent;
             backdrop-filter: none;
-            border-bottom: 1px solid rgba(148, 163, 184, 0.08);
+            border-bottom: none;
+            height: 2.4rem;
+        }
+        /* Hide empty local Deploy button while keeping sidebar toggle usable */
+        div[data-testid="stAppDeployButton"] {
+            display: none !important;
         }
 
         .main .block-container {
-            padding-top: 4.5rem;
+            padding-top: 2.0rem;
             padding-bottom: 3rem;
             max-width: 1380px;
         }

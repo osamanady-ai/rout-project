@@ -167,14 +167,18 @@ def apply_theme(page_title: str = "SegmentAI") -> None:
         section[data-testid="stSidebar"] [data-testid="stSidebarNav"]::after {
             content: "Eng.Osama Nady";
             display: block;
-            margin-top: 0.9rem;
-            padding: 0.75rem 0.75rem 0.4rem 0.75rem;
+            margin-top: 0.85rem;
+            padding: 0.75rem 0.75rem 0.45rem 0.75rem;
             text-align: center;
             font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
-            font-size: 0.85rem;
-            font-weight: 600;
-            letter-spacing: 0.02em;
-            color: #CBD5E1;
+            font-size: 0.96rem;
+            font-weight: 700;
+            letter-spacing: 0.03em;
+            background: linear-gradient(90deg, #A78BFA 0%, #38BDF8 55%, #34D399 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            filter: drop-shadow(0 0 8px rgba(56, 189, 248, 0.45));
         }
         /* Make multiselect chips compact & neat */
         span[data-baseweb="tag"] {

@@ -127,31 +127,35 @@ with col_out:
     )
     fig_aff.update_xaxes(title="Relative affinity (%)", range=[0, max(aff_df["affinity_pct"]) * 1.26 + 5])
     fig_aff.update_yaxes(title="")
-    style_plotly(fig_aff, height=255, title="Affinity Across All Segment Centroids")
+    style_plotly(fig_aff, height=265, title="Affinity Across All Segment Centroids")
     st.plotly_chart(fig_aff, width="stretch")
 
+# Full-width balanced row: Playbook + Input Benchmark (zero dead whitespace!)
+render_section(f"Recommendations & benchmark for {seg_name}", "target")
+pb_col, bm_col = st.columns([1.05, 1.15], gap="large")
+with pb_col:
     render_html(
         f"""
-        <div class="sa-panel">
-            <div class="sa-panel-title">Recommended banking playbook for {seg_name}</div>
-            <div class="sa-panel-desc" style="margin-bottom:0.35rem;"><strong>Strategy:</strong> {result['strategy']}</div>
+        <div class="sa-panel" style="height:100%;border-left:3px solid {seg_color};margin-bottom:0;">
+            <div class="sa-panel-title">Recommended banking playbook</div>
+            <div class="sa-panel-desc" style="margin-bottom:0.45rem;"><strong>Strategy:</strong> {result['strategy']}</div>
             <ul class="sa-list">{''.join(f'<li>{a}</li>' for a in result['actions'])}</ul>
         </div>
         """
     )
 
-render_section("Input vs. assigned segment benchmark", "target")
-prof = result["profile"]
-bench_df = pd.DataFrame(
-    [
-        ("Frequency (tx)", f"{payload['Frequency']:.0f}", f"{prof['frequency_mean']:.2f} (mean)", f"{cfg['feature_means']['Frequency']:.2f} (mean)"),
-        ("Monetary ($ USD)", f"${payload['Monetary']:,.2f}", f"${prof['monetary_median']:,.2f}", f"${cfg['feature_medians']['Monetary']:,.2f}"),
-        ("Account Balance ($ USD)", f"${payload['AccountBalance']:,.2f}", f"${prof['balance_median']:,.2f}", f"${cfg['feature_medians']['AccountBalance']:,.2f}"),
-        ("Avg Transaction (derived)", f"${payload['Monetary']/max(payload['Frequency'],1):,.2f}", f"${prof['avg_tx_median']:,.2f}", "—"),
-    ],
-    columns=["Feature", "Entered Customer", f"{seg_name} Median", "Global Median"],
-)
-st.dataframe(bench_df, width="stretch", hide_index=True)
+with bm_col:
+    prof = result["profile"]
+    bench_df = pd.DataFrame(
+        [
+            ("Frequency (tx)", f"{payload['Frequency']:.0f}", f"{prof['frequency_mean']:.2f} (mean)", f"{cfg['feature_means']['Frequency']:.2f} (mean)"),
+            ("Monetary ($ USD)", f"${payload['Monetary']:,.2f}", f"${prof['monetary_median']:,.2f}", f"${cfg['feature_medians']['Monetary']:,.2f}"),
+            ("Account Balance ($ USD)", f"${payload['AccountBalance']:,.2f}", f"${prof['balance_median']:,.2f}", f"${cfg['feature_medians']['AccountBalance']:,.2f}"),
+            ("Avg Transaction (derived)", f"${payload['Monetary']/max(payload['Frequency'],1):,.2f}", f"${prof['avg_tx_median']:,.2f}", "—"),
+        ],
+        columns=["Feature", "Entered Customer", f"{seg_name} Median", "Global Median"],
+    )
+    st.dataframe(bench_df, width="stretch", hide_index=True)
 
 with st.expander("Batch CSV Scoring", expanded=False):
     st.caption("Upload a CSV with columns: `Frequency`, `Monetary`, `AccountBalance` (in USD $).")

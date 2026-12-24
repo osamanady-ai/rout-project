@@ -13,7 +13,7 @@ from src.ui_theme import apply_theme, render_sidebar_brand, render_sidebar_statu
 
 st.set_page_config(
     page_title="SegmentAI",
-    page_icon="🟣",
+    page_icon="assets/logo.png",
     layout="wide",
     initial_sidebar_state="expanded",
 )
